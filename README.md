@@ -33,3 +33,7 @@ GoogleADK/
 ├── requirements.txt  # Project dependencies
 └── README.md        # This file
 ```
+
+
+## References
+https://github.com/bhancockio/agent-development-kit-crash-course/
